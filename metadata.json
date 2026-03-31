@@ -1,0 +1,5 @@
+{
+  "name": "Google Tasks Kanban",
+  "description": "A full-stack Kanban board that syncs bi-directionally with Google Tasks, mapping statuses using metadata tags.",
+  "requestFramePermissions": []
+}
